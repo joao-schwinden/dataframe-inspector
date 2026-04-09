@@ -37,22 +37,6 @@ dataset-inspector/
 pip install pandas numpy tabulate
 ```
 
-
-## Usage
-
-First, generate the synthetic dataset:
-
-```bash
-python generate_data.py
-```
-
-Then run the inspector:
-
-```bash
-python main.py --file data/clients.csv
-```
-
-
 ## How to Use
 
 ### 1. Generate the dataset
